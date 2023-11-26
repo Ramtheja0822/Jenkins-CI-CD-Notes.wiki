@@ -2,15 +2,15 @@
 
 Environment: A platform which is used to run our application.
 
-### Application Environments:
-Prod (Production environment);
-Dev (Development environment);
-QA (Testing environment);
+### Application Environments
+ Prod (Production environment)
+ Dev (Development environment)
+ QA (Testing environment)
+ DEV Env: Developers will use to perform integration testing
+ QA Env: Testers will use to perform Functional testing
+ UAT Env: User acceptance testing (Client side team will perform application testing)
+ Pilot env: It is also called as Pre-production environment (performance testing)
 
-DEV Env: Developers will use to perform integration testing
-QA Env: Testers will use to perform Functional testing
-UAT Env: User acceptance testing (Client side team will perform application testing)
-Pilot env: It is also called as Pre-production environment (performance testing)
 PROD Env: Live Environment. End users will access application running in PROD environment(End users can access the application).
 
 Dev+Ops ===> DevOps
