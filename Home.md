@@ -1,4 +1,4 @@
-=== Part 1 : Summary ====
+=== Part 1 : Summary ===
 
  1) What is Build & Deployment process.
  2) Application Environments.
@@ -6,6 +6,7 @@
  4) Challenges in Manual Build & Deployment process.
  5) What is Jenkins.
  6) What is CI/CD.
+
 ===============================================================
 ### Realtime Application Environments:
 
