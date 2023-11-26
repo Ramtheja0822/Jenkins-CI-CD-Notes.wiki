@@ -1,4 +1,4 @@
-### Jenkins ###
+### What is Jenkins ###
 	. Jenkins is free software.
 	. Jenkins is developed using java language.
 	. Jenkins is used to automate build & deployment process.
