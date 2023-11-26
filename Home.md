@@ -18,7 +18,7 @@ Continuous Integration : When code changes happen it should be ready to test.
 Continuous Delivery : Keep it ready for release.
 Continuous Deployment : Deploy the project to production.
 
-Note:  For production deploy we need to take client approval.
+Note:  For production deployment, we need to take client approval.
 
 ![image](https://github.com/Ramtheja0822/Jenkins-CI-CD-Notes/assets/53041307/be7627bb-0e0d-4fa7-a60a-ac8f1367824b)
 
