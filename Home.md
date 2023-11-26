@@ -3,9 +3,9 @@
 Environment: A platform which is used to run our application.
 
 ### Application Environments:
-Prod (Production environment)
-Dev (Development environment)
-QA (Testing environment)
+Prod (Production environment);
+Dev (Development environment);
+QA (Testing environment);
 
 DEV Env: Developers will use to perform integration testing
 QA Env: Testers will use to perform Functional testing
