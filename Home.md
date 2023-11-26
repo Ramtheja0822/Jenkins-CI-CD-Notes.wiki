@@ -1,9 +1,8 @@
-
-
 ### Realtime Application Environments:
 
 Environment: A platform which is used to run our application.
-Application Environments:
+
+### Application Environments:
 Prod (Production environment)
 Dev (Development environment)
 QA (Testing environment)
