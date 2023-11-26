@@ -1,10 +1,8 @@
 
-![image](https://github.com/Ramtheja0822/Jenkins-CI-CD-Notes/assets/53041307/5f058da2-9995-4375-815b-a3d088538e2f)
 
-Realtime Application Environments:
+### Realtime Application Environments:
 
 Environment: A platform which is used to run our application.
-
 Application Environments:
 Prod (Production environment)
 Dev (Development environment)
@@ -22,7 +20,7 @@ Development + Operations ===> DevOps
 
 DevOps is a process which is used to collaborate development team work & operations team work. 
 
-Build & Deployment Process:
+### Build & Deployment Process:
    1) Take latest source code from Git Hub.
    2) Compile project source code.
    3) Execute Unit Test cases.
@@ -30,6 +28,17 @@ Build & Deployment Process:
    5) Package the application (jar / war)
    6) Upload the build artifacts in Nexus 
    7) Deploy the application in server.
+
+![image](https://github.com/Ramtheja0822/Jenkins-CI-CD-Notes/assets/53041307/5f058da2-9995-4375-815b-a3d088538e2f)
+
+### Challenges in manual process:
+    1) Every day we need to deploy latest code.
+    2) Deploy code in multiple environments.
+    3) Takes lot of time 
+    4) Repeated work
+    5) Error prone
+
+To over this manual process by using Jenkins...
 
 ### What is Jenkins ###
 	. Jenkins is free software.
