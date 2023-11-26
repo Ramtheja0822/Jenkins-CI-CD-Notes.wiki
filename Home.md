@@ -1,3 +1,36 @@
+
+![image](https://github.com/Ramtheja0822/Jenkins-CI-CD-Notes/assets/53041307/5f058da2-9995-4375-815b-a3d088538e2f)
+
+Realtime Application Environments:
+
+Environment: A platform which is used to run our application.
+
+Application Environments:
+Prod (Production environment)
+Dev (Development environment)
+QA (Testing environment)
+
+DEV Env: Developers will use to perform integration testing
+QA Env: Testers will use to perform Functional testing
+UAT Env: User acceptance testing (Client side team will perform application testing)
+Pilot env: It is also called as Pre-production environment (performance testing)
+PROD Env: Live Environment. End users will access application running in PROD environment(End users can access the application).
+
+Dev+Ops ===> DevOps
+
+Development + Operations ===> DevOps
+
+DevOps is a process which is used to collaborate development team work & operations team work. 
+
+Build & Deployment Process:
+   1) Take latest source code from Git Hub.
+   2) Compile project source code.
+   3) Execute Unit Test cases.
+   4) Perform Code Review using SonarQube
+   5) Package the application (jar / war)
+   6) Upload the build artifacts in Nexus 
+   7) Deploy the application in server.
+
 ### What is Jenkins ###
 	. Jenkins is free software.
 	. Jenkins is developed using java language.
